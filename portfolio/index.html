@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Muhammed Jasim, MERN stack developer.">
+  <title>Muhammed Jasim | MERN Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#home" aria-label="Muhammed Jasim home">
+      <span class="brand-mark">MJ</span>
+      <span>Muhammed Jasim</span>
+    </a>
+
+    <nav class="nav" data-nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">MERN Stack Developer</p>
+        <h1>Muhammed Jasim</h1>
+        <p class="hero-copy">
+          I build fast, secure, and polished web applications with MongoDB, Express.js, React, and Node.js.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Work</a>
+          <a class="button secondary" href="#contact">Hire Me</a>
+        </div>
+
+        <dl class="metrics" aria-label="Portfolio highlights">
+          <div>
+            <dt>12+</dt>
+            <dd>Projects</dd>
+          </div>
+          <div>
+            <dt>4</dt>
+            <dd>Core Stack</dd>
+          </div>
+          <div>
+            <dt>100%</dt>
+            <dd>Focused</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-label="Profile photo">
+        <div class="photo-frame">
+          <img src="./profile.jpeg" alt="Muhammed Jasim" data-profile-image>
+          <div class="photo-fallback" data-profile-fallback>MJ</div>
+        </div>
+        <div class="status-strip">
+          <span class="status-dot"></span>
+          Available for MERN projects
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>Developer who turns ideas into reliable web products.</h2>
+      </div>
+      <div class="about-grid">
+        <p>
+          I am a MERN stack developer focused on building responsive frontends, scalable APIs, clean database models, and smooth user experiences. I enjoy solving real business problems with code that is easy to maintain and ready to grow.
+        </p>
+        <div class="about-panel">
+          <span>Current focus</span>
+          <strong>React apps, REST APIs, authentication, dashboards, and deployment-ready full-stack products.</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>Full-stack tools I use to ship modern applications.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article>
+          <h3>Frontend</h3>
+          <p>React, JavaScript, HTML5, CSS3, responsive UI, reusable components, state management.</p>
+        </article>
+        <article>
+          <h3>Backend</h3>
+          <p>Node.js, Express.js, REST APIs, JWT authentication, middleware, validation, server architecture.</p>
+        </article>
+        <article>
+          <h3>Database</h3>
+          <p>MongoDB, Mongoose, schema design, aggregation, indexing, CRUD operations.</p>
+        </article>
+        <article>
+          <h3>Workflow</h3>
+          <p>Git, GitHub, deployment, debugging, API testing, clean documentation, performance basics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading row-heading">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2>Selected MERN work.</h2>
+        </div>
+        <div class="filter-group" aria-label="Project filters">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="frontend">Frontend</button>
+          <button class="filter-button" type="button" data-filter="fullstack">Full Stack</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="fullstack">
+          <div class="project-top">
+            <span>E-Commerce</span>
+            <a href="#" aria-label="Open e-commerce project">View</a>
+          </div>
+          <h3>Storefront Platform</h3>
+          <p>Product listing, cart flow, user login, order handling, and admin-ready data structure.</p>
+          <ul>
+            <li>React</li>
+            <li>Express</li>
+            <li>MongoDB</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-category="fullstack">
+          <div class="project-top">
+            <span>Dashboard</span>
+            <a href="#" aria-label="Open dashboard project">View</a>
+          </div>
+          <h3>Analytics Admin Panel</h3>
+          <p>Secure dashboard with charts, role-based views, API integration, and clean table workflows.</p>
+          <ul>
+            <li>Node.js</li>
+            <li>JWT</li>
+            <li>Charts</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-category="frontend">
+          <div class="project-top">
+            <span>Frontend</span>
+            <a href="#" aria-label="Open portfolio UI project">View</a>
+          </div>
+          <h3>Responsive Portfolio UI</h3>
+          <p>Modern personal brand site with mobile navigation, smooth scrolling, and polished sections.</p>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow">Experience</p>
+        <h2>How I approach full-stack development.</h2>
+      </div>
+
+      <div class="timeline">
+        <article>
+          <span>01</span>
+          <div>
+            <h3>Plan the product</h3>
+            <p>Understand user needs, define routes, data models, API contracts, and the UI flow.</p>
+          </div>
+        </article>
+        <article>
+          <span>02</span>
+          <div>
+            <h3>Build cleanly</h3>
+            <p>Create reusable React components, dependable Express APIs, and structured MongoDB schemas.</p>
+          </div>
+        </article>
+        <article>
+          <span>03</span>
+          <div>
+            <h3>Polish and deploy</h3>
+            <p>Test core flows, improve responsiveness, handle errors, and prepare the app for production.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>Let us build something useful.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-details">
+          <a href="mailto:jazimmohd22@gmail.com">jazimmohd22@gmail.com</a>
+          <a href="tel:+917902626901">+91 7902626901</a>
+          <a href="https://github.com/mohdjazim22" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/jazimmohd" target="_blank" rel="noreferrer">
+  Linkedin.
+</a>
+        </div>
+
+        <form class="contact-form" data-contact-form>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Send Message</button>
+          <p class="form-note" data-form-note role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span data-year></span> Muhammed Jasim.</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
